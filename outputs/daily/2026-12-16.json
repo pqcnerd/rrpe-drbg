@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-16",
+  "symbols": [
+    {
+      "symbol": "SPY",
+      "commit": "0b28dc89c524675eb18baa4d7c5be994952e32002e2b1955a2d9da85a104750b",
+      "commit_bar_ts_et": "2026-12-16T15:55:00-05:00",
+      "committed_at_utc": "2026-12-17T01:38:06.732331+00:00",
+      "commit_inputs": {
+        "symbol": "SPY",
+        "prediction": 0,
+        "p_commit": 697.57,
+        "commit_bar_ts_et": "2026-12-16T15:55:00-05:00",
+        "timestamp_commit_utc": "2026-12-17T01:38:06.732331+00:00",
+        "context": "2026-12-16|SPY|NYSE|close"
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "commit": "5ca91d879546fad2f60aff8b76fd3e2ae1dbb75a877b3ad29b76a4d66bc87be1",
+      "commit_bar_ts_et": "2026-12-16T15:55:00-05:00",
+      "committed_at_utc": "2026-12-17T01:38:07.247127+00:00",
+      "commit_inputs": {
+        "symbol": "AAPL",
+        "prediction": 0,
+        "p_commit": 326.56,
+        "commit_bar_ts_et": "2026-12-16T15:55:00-05:00",
+        "timestamp_commit_utc": "2026-12-17T01:38:07.247127+00:00",
+        "context": "2026-12-16|AAPL|NASDAQ|close"
+      }
+    }
+  ],
+  "meta": {
+    "generated_at_utc": "2026-12-17T01:38:05.675101+00:00",
+    "code_commit": "1364d5d2413ffb42f6ed03e9185308a35d23ffcd"
+  }
+}
