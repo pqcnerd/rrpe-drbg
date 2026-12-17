@@ -29,7 +29,7 @@
       "sign_bit": 0,
       "mag_q": 255,
       "symbol_bytes_hex": "000000ff",
-      "revealed_at_utc": "2026-12-17T01:46:13.860293+00:00"
+      "revealed_at_utc": "2026-12-17T01:46:45.676591+00:00"
     },
     {
       "symbol": "AAPL",
@@ -59,7 +59,7 @@
       "sign_bit": 0,
       "mag_q": 255,
       "symbol_bytes_hex": "000000ff",
-      "revealed_at_utc": "2026-12-17T01:46:14.626858+00:00"
+      "revealed_at_utc": "2026-12-17T01:46:46.323493+00:00"
     }
   ],
   "meta": {
