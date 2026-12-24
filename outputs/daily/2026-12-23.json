@@ -65,5 +65,13 @@
   "meta": {
     "generated_at_utc": "2026-12-24T00:56:46.025512+00:00",
     "code_commit": "29ca26f4f40b182b1fd5f3a27697030c8abeabf6"
+  },
+  "extractor": {
+    "seed_source": "https://drand.cloudflare.com/public/latest",
+    "seed_value": "38fcd527fd8c1777c48a90a17d7c0307a84779938f64852fd79438345fcd4a2c",
+    "window": 256,
+    "output_bits": 256,
+    "output_hex": "d3c1b6be30425ff09d13981278ae6c5b3dfd267fd95b17f0d1d91a13f74e4d1f",
+    "generated_at_utc": "2026-12-24T01:24:50.315094+00:00"
   }
 }
